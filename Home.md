@@ -2,4 +2,4 @@
 
 A place where I test and explore GitHub.
 
-Go to 2nd page [here](./../Tests).
+Go to 2nd page [here](./Tests).
