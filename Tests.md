@@ -2,4 +2,4 @@ Second page.
 
 Still testing and exploring GitHub.
 
-Go to main [~link~](#).
+Go to main [link](./).
